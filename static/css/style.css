@@ -1,0 +1,359 @@
+*{
+    box-sizing: border-box;
+}
+
+.navbar-brand {
+    background-image: url("../Images/logo.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 48px;
+    height: 48px;
+}
+.navbar-nav .nav-item:hover , .activ{
+    background-color: #dda923b7;
+}
+
+.activ{
+    border-radius: 20px;
+    margin: auto;
+}
+
+
+
+
+
+
+h3{
+font-family: lato;
+font-weight: 600;
+margin: 20px auto 10px auto;
+color: white;
+}
+.carousel-item{
+padding: 15px;
+cursor: -webkit-grabbing;
+
+& img{
+    border-radius: 30px;
+    height: 500px;
+    
+    box-shadow: 0px 5px 5px rgba(0,0,0,.21);
+transition: .25s linear;  
+}
+
+&:hover{
+    & img{
+    transform: translatey(-1%);
+    }
+}
+}
+.carousel-indicators li{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 1px;
+    text-indent: -999px;
+    cursor: pointer;
+    background-color: #000 \9;
+    background-color: rgba(0,0,0,0);
+    border: 1px solid #fff;
+    border-radius: 10px;
+    margin: 2px;
+    position: relative;
+    top: 30px;
+&.active{
+    background: #fff;
+    
+}
+}
+@media only screen and (max-width: 650px)
+{
+.carousel-item img{
+    height: auto;
+}
+}
+.carousel-control-prev{
+left: -50px;
+margin: 0 -25px;
+}
+.carousel-control-next{
+right: -50px;
+margin: 0 -25px;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background: #1c1a17;
+    color: #5b4636;
+}   
+.heading{
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: #efb207;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+.era {
+    background-color: #fff8e7;
+    border: 2px solid #d2b48c;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.era:hover {
+    transform: translateY(-10px);
+}
+
+.era img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.era h3 {
+    color: #5b4636;
+}
+
+footer {
+    background-color: #000000;
+    color: #f5f0e1;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+.era h5 {
+    color: #5b4636;
+}
+
+
+
+
+.img-us{    
+    width: 100%;
+    border-radius: 50%;
+}
+
+.container-ab {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    background: #1c1a17;
+    color: #5b4636;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.heds{
+    color: #2c3e50;
+}
+
+.desc {
+    color: #444;
+}
+
+.team-member {
+    margin-bottom: 15px;
+    padding-left: 15px;
+    border-left: 4px solid #3498db;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+
+
+
+    .cont{
+        font-family: 'Poppins', sans-serif;
+        background: url(../Images/egyptian-wall.jpg);
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+    }
+
+    main{
+    display: flex;
+    justify-content: center;
+    }
+    .contact-us{
+    position: relative;
+    margin-top: 100px;
+    background-color: #333333b0;
+    padding: 70px;
+    border-radius: 20px;  
+    box-shadow: 2px 10px rgb(0, 0, 0,.1);  
+    }
+    .contact-us h2 {
+    color:#000000 ;
+    font-size: 25px;
+    } 
+    .contact-us p{
+    color: #f5e3b3; 
+    padding: 20px;
+    }
+    .contact-us input,
+    .contact-us textarea{
+    display: block;
+    width: 100%;
+    margin: 12px 0px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 0px;
+    }
+    .contact-us #btn-submit {
+    width: 100%;
+    background-color: #000000aa;
+    cursor: pointer;
+    color: #c9d6b88d;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    transition: 1s;
+    }
+    .contact-us #btn-submit:hover{
+    background-color: #c9d6b88d;
+    color: #000000d6;
+    }
+    .contact-us .social {
+    margin: 20px ;
+    display: flex;
+    justify-content: space-between;
+    }
+
+
+
+
+    .intro {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100vh;
+    display: flow-root;
+    width: 100%;
+    position: relative;
+}
+
+
+.intro::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../Images/pexels-taha-abbas-154796445-11517391.jpg) no-repeat center/cover;
+    opacity: 0.55;
+    z-index: -1;
+}
+
+.intro h1 {
+    position: relative;
+    color: white;
+    display: flex;
+    justify-content: center;
+    top: 84px;
+    font-size: 46px;
+}
+.intro p {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    top: 133px;
+    font-size: 27px;
+    color: white;
+}
+.btn {
+    text-decoration: none;
+    font-size: 23px;
+    color: white;
+    border: solid 3px #000000a1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 290px;
+    margin: auto;
+    top: 192px;
+    padding: 8px 26px;
+    border-radius: 17px;
+    cursor: pointer;
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px 5px rgba(255, 255, 255, 0.345);
+}
+    
+    .titanc{
+        font-family: 'Kufam', sans-serif;
+        color: white;
+        line-height: 5.1vh;
+        word-spacing: 0.1vw;
+        text-shadow: 2px 3px 3px rgba(0, 0, 0, 0.5);
+        font-size: 24px;
+    }
+
+
+    
+    
+    
+    .titanc p .More1, .titanc p .More2, .titanc p .More3, .titanc p .More4, .titanc p .More5{
+    color: #be8800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.imganc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+
+.imgs{
+    border: solid 2px white;
+    border-radius: 20px;
+    border: #ffffff solid 2px;
+    box-shadow: -25px 25px 15px rgba(0, 0, 0, 0.643);
+}
+
+.imgs:hover , .cardd:hover{
+    transform: scale(1.1);
+    transition: 1.5s;
+}
+
+hr{
+    border-bottom: #ffffff solid 5.5px;
+    width: 85vw;
+}
+
+.isbod{
+    background-image: url(../Images/imgislam/old-paper-texture-for-the-design-natural-background-toned-abstract-old-brown-paper-as-vintage-wallpaper-backdrop-ai-generated-free-photo\ 2222.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}

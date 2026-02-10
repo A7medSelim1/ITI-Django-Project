@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>{{ post.name }}</title>
+</head>
+<body>
+    <div class="container">
+    {% block content %}
+        <div class="row">
+            <div class="col-12"> 
+                <div class="card text-dark bg-warning mt-2 mb-3 cardd" style="max-width: 25rem;">
+                    <div class="card-header cardd my-2"> <h2>{{ post.name }}</h2></div>
+                </div>
+            </div>
+        </div>
+        <div class="row" >
+            <div class="col-12">
+            <img src="{{ post.image.url }}" class="img-fluid rounded imgs" alt="">
+            </div>
+            <div class="col-12 titanc text-center">
+                <p>{{ post.descrip }}</p>
+                <p><a class="More1" href="{{ post.link }}" target="_blank">Learn more</a><br>
+                <a href="{% url 'ancient'  %}">Back to Ancient List</a></p>
+            </div>
+        </div>
+    {% endblock %}
+    </div>
+</body>
+</html>
